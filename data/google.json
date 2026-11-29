@@ -126,11 +126,66 @@
     "data": "2026-11-28",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
  "hyundai-tangara": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25aMlUycFdlVmw0U0hwT2VrczRObVpGT1hsMlkxRRAB",
+    "ts": "2026-11-28T22:16:21.880Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2kwNGJHY3pXREZyVEhKaE16VmFXalpuY2xoUU0zYxAB",
+    "ts": "2026-11-28T22:13:59.094Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSUlFUWmFaMlE1TUVkcFpVbFVMVGREVldaeVQxRRAB",
+    "ts": "2026-11-28T19:23:59.021Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pnd01sVlpVMWhFUWtWTmJITlRhMFpvZEhGcFRrRRAB",
+    "ts": "2026-11-28T18:41:51.446Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkRmJrSlNjV3hXVUZCamJFWXdYMjkzTTFnNWNrRRAB",
+    "ts": "2026-11-28T16:01:28.207Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pseVgzaHFVMDV2YUVFdFVuTmpUM0I1Y21STFUyYxAB",
+    "ts": "2026-11-28T16:00:21.708Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOU1pXOTVjR0p0V1U0dE5FbEJSVEJzTkVKbmVtYxAB",
+    "ts": "2026-11-28T15:58:50.980Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT20xbWNIRlBVM0pPYmpkQ1dVWllSMjEzYTNoQ2RHYxAB",
+    "ts": "2026-11-28T12:40:02.197Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsSlNIcGZUMFIwV2tKUWQwdHdNM1pyVVZCbFNtYxAB",
+    "ts": "2026-11-28T12:34:49.801Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWc1MwRm9YemRqTUhaUFRISTBXVVZJZWxBNGFYYxAB",
+    "ts": "2026-11-28T12:34:22.216Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2pndFdtRjZjRXM0Y1ZaNFNXNWxlRVZxUzBGdFNGRRAB",
     "ts": "2026-11-27T13:53:12.346Z",
@@ -366,11 +421,21 @@
     "data": "2026-11-28",
     "nota": 4.6,
     "total": 313
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 4.6,
+    "total": 323
    }
   ]
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2paNWVqTklOMWhrZVV0TlR6WmFkVFJ6Yld0U1UwRRAB",
+    "ts": "2026-11-28T15:59:41.472Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNemQxWTBhMlJXUmtwUGNqTlRYemhyVURsT1RYYxAB",
     "ts": "2026-11-23T20:46:50.041Z",
@@ -486,6 +551,11 @@
     "data": "2026-11-28",
     "nota": 4.5,
     "total": 594
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 4.5,
+    "total": 595
    }
   ]
  },
@@ -671,6 +741,11 @@
     "data": "2026-11-28",
     "nota": 4.6,
     "total": 668
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 4.6,
+    "total": 668
    }
   ]
  },
@@ -773,6 +848,11 @@
    },
    {
     "data": "2026-11-28",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-11-29",
     "nota": 4.4,
     "total": 34
    }
@@ -950,6 +1030,11 @@
     "data": "2026-11-28",
     "nota": 4.7,
     "total": 256
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 4.7,
+    "total": 256
    }
   ]
  },
@@ -1054,11 +1139,111 @@
     "data": "2026-11-28",
     "nota": 5,
     "total": 6
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 5,
+    "total": 6
    }
   ]
  },
  "clicar-caceres": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVFpYTmlSMnRoTjNoemVsRllUWGs1UjFCZmJuYxAB",
+    "ts": "2026-11-28T16:53:42.613Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxb2JEQXpWbEppVlRGSU5reE1XR3d6TW01NlduYxAB",
+    "ts": "2026-11-28T16:26:48.437Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25jd056UnpNRE14VjNCdllraDJkRjh4VUZONVEzYxAB",
+    "ts": "2026-11-28T16:22:45.518Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkcU9XRnJZVms1TUVaYVRWQTBOaTF0Y1hCUGNHYxAB",
+    "ts": "2026-11-28T16:20:53.791Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRMVNrZzRMVms0YkVwM2FYcElhbGt6ZEVFMk5IYxAB",
+    "ts": "2026-11-28T16:18:42.830Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKeWNFSTNUbEZuY0U1dWN6VTRUVGhQY0U5T1drRRAB",
+    "ts": "2026-11-28T16:18:20.326Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21FelVVaFlkVmQxY3kxWWRsbHFZM2RRTTFjeU1IYxAB",
+    "ts": "2026-11-28T16:17:38.779Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCSGQyNW9OMjVVTXpKaE5HeFBkalkxY0VwUllWRRAB",
+    "ts": "2026-11-28T16:17:22.357Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25sUWVWVkVOMnhPWVVsMFJqa3pTRGhrU1MxSk1uYxAB",
+    "ts": "2026-11-28T16:06:51.338Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25CaVZtRTBiWFp2V1ZOU1QzTklNekF5VDNwVFJIYxAB",
+    "ts": "2026-11-28T16:06:25.066Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21JMldWZHVlbnBNZFU5RGF6WkZSREZhY2pWd1ZIYxAB",
+    "ts": "2026-11-28T16:06:12.256Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKalJ6ZFRNbWN0Y1RGd1NHOXJhbTVaVGtFd09YYxAB",
+    "ts": "2026-11-28T16:06:02.132Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2toWVJXNW5jSEV3UWxSUlJrRkJNVEkwUjJweGFXYxAB",
+    "ts": "2026-11-28T16:05:27.159Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2sweVNYVm1VVkkyU0ZvNWRFWklXREUwWVdzeGNrRRAB",
+    "ts": "2026-11-28T16:05:08.895Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjMExVeGhOR1JzVWxkeExYWlBYMkpwWm1wNmVrRRAB",
+    "ts": "2026-11-28T16:03:55.886Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkeVRVZFJOMW8yWTA1b1QwOHlkRXBEU0hwT01rRRAB",
+    "ts": "2026-11-28T16:03:39.187Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tJd1pFdEdZMHRMV0RaV2MwRjZObGhwYUZwRFIzYxAB",
+    "ts": "2026-11-28T16:03:04.462Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4VVJIbzNXVXB0UkU5bWJ6Y3hUbm96WlZaR2VVRRAB",
+    "ts": "2026-11-28T16:03:03.452Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVeldHWk5UMDVyYTI5dGNUWjRZelJzWHpJM2FHYxAB",
+    "ts": "2026-11-28T16:01:24.683Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxaFJtWTRWRXBSZURWbWNURXRhRVJHY2psU1JFRRAB",
     "ts": "2026-11-27T21:48:51.517Z",
@@ -1264,6 +1449,11 @@
     "data": "2026-11-28",
     "nota": 4.9,
     "total": 34
+   },
+   {
+    "data": "2026-11-29",
+    "nota": 4.9,
+    "total": 53
    }
   ]
  }
