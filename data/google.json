@@ -131,11 +131,36 @@
     "data": "2026-11-29",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-11-30",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
  "hyundai-tangara": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21wU1MwdHpaRVJxU3poRmJsRTNOelZvUldwdE9WRRAB",
+    "ts": "2026-11-29T19:59:22.237Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25ZdFducGtWSE5hVVZWRGFtSkZWazlCVTNaQmJVRRAB",
+    "ts": "2026-11-29T19:35:12.852Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21aNU0xUmhkazFJYUZSaVJVMXNSV1I0TTJoWGExRRAB",
+    "ts": "2026-11-29T19:09:04.397Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2trdFZrUk5UbmRrYlVseFRtWXhjVlZKYUhOcWVIYxAB",
+    "ts": "2026-11-29T18:23:48.893Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25aMlUycFdlVmw0U0hwT2VrczRObVpGT1hsMlkxRRAB",
     "ts": "2026-11-28T22:16:21.880Z",
@@ -426,6 +451,11 @@
     "data": "2026-11-29",
     "nota": 4.6,
     "total": 323
+   },
+   {
+    "data": "2026-11-30",
+    "nota": 4.6,
+    "total": 327
    }
   ]
  },
@@ -554,6 +584,11 @@
    },
    {
     "data": "2026-11-29",
+    "nota": 4.5,
+    "total": 595
+   },
+   {
+    "data": "2026-11-30",
     "nota": 4.5,
     "total": 595
    }
@@ -746,6 +781,11 @@
     "data": "2026-11-29",
     "nota": 4.6,
     "total": 668
+   },
+   {
+    "data": "2026-11-30",
+    "nota": 4.6,
+    "total": 668
    }
   ]
  },
@@ -853,6 +893,11 @@
    },
    {
     "data": "2026-11-29",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-11-30",
     "nota": 4.4,
     "total": 34
    }
@@ -1035,6 +1080,11 @@
     "data": "2026-11-29",
     "nota": 4.7,
     "total": 256
+   },
+   {
+    "data": "2026-11-30",
+    "nota": 4.7,
+    "total": 256
    }
   ]
  },
@@ -1142,6 +1192,11 @@
    },
    {
     "data": "2026-11-29",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-11-30",
     "nota": 5,
     "total": 6
    }
@@ -1452,6 +1507,11 @@
    },
    {
     "data": "2026-11-29",
+    "nota": 4.9,
+    "total": 53
+   },
+   {
+    "data": "2026-11-30",
     "nota": 4.9,
     "total": 53
    }
