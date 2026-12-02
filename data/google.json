@@ -141,6 +141,11 @@
     "data": "2026-12-01",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-02",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -466,6 +471,11 @@
     "data": "2026-12-01",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-02",
+    "nota": 4.6,
+    "total": 326
    }
   ]
  },
@@ -604,6 +614,11 @@
    },
    {
     "data": "2026-12-01",
+    "nota": 4.5,
+    "total": 595
+   },
+   {
+    "data": "2026-12-02",
     "nota": 4.5,
     "total": 595
    }
@@ -816,6 +831,11 @@
     "data": "2026-12-01",
     "nota": 4.6,
     "total": 670
+   },
+   {
+    "data": "2026-12-02",
+    "nota": 4.6,
+    "total": 670
    }
   ]
  },
@@ -935,11 +955,26 @@
     "data": "2026-12-01",
     "nota": 4.4,
     "total": 34
+   },
+   {
+    "data": "2026-12-02",
+    "nota": 4.4,
+    "total": 34
    }
   ]
  },
  "vw-caceres": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25KWlQzRjFUbFJaYUcxelNrRkhRV0pTVGxsVVpsRRAB",
+    "ts": "2026-12-01T21:30:21.921Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WUVp5MVdPVkJEWjNVd1ZXSXpTRmhOVFVvd2MyYxAB",
+    "ts": "2026-12-01T19:22:30.954Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSWmExbHJjRlZsUVVWRU9FOXhRWE5mY0d4M1dIYxAB",
     "ts": "2026-11-26T15:30:06.225Z",
@@ -1125,6 +1160,11 @@
     "data": "2026-12-01",
     "nota": 4.7,
     "total": 256
+   },
+   {
+    "data": "2026-12-02",
+    "nota": 4.7,
+    "total": 258
    }
   ]
  },
@@ -1242,6 +1282,11 @@
    },
    {
     "data": "2026-12-01",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-02",
     "nota": 5,
     "total": 6
    }
@@ -1562,6 +1607,11 @@
    },
    {
     "data": "2026-12-01",
+    "nota": 4.9,
+    "total": 53
+   },
+   {
+    "data": "2026-12-02",
     "nota": 4.9,
     "total": 53
    }
