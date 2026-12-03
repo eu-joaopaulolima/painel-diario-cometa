@@ -146,6 +146,11 @@
     "data": "2026-12-02",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-03",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -476,11 +481,21 @@
     "data": "2026-12-02",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-03",
+    "nota": 4.6,
+    "total": 326
    }
   ]
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNVVsZ3RaVWhKWjA1a1NFMURkRUUyWjJGUlNWRRAB",
+    "ts": "2026-12-02T22:18:31.057Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2paNWVqTklOMWhrZVV0TlR6WmFkVFJ6Yld0U1UwRRAB",
     "ts": "2026-11-28T15:59:41.472Z",
@@ -621,11 +636,21 @@
     "data": "2026-12-02",
     "nota": 4.5,
     "total": 595
+   },
+   {
+    "data": "2026-12-03",
+    "nota": 4.5,
+    "total": 596
    }
   ]
  },
  "hyundai-sinop": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKQlZGWlFSa1J0YWsxTVZuVktZbU5WVGtSNVdVRRAB",
+    "ts": "2026-12-02T14:22:24.317Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT201MmRXcHFhWGRMWDFseGVVVm5WSFpLZEZrMVYyYxAB",
     "ts": "2026-12-01T01:57:58.827Z",
@@ -836,6 +861,11 @@
     "data": "2026-12-02",
     "nota": 4.6,
     "total": 670
+   },
+   {
+    "data": "2026-12-03",
+    "nota": 4.6,
+    "total": 671
    }
   ]
  },
@@ -958,6 +988,11 @@
    },
    {
     "data": "2026-12-02",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-03",
     "nota": 4.4,
     "total": 34
    }
@@ -1165,6 +1200,11 @@
     "data": "2026-12-02",
     "nota": 4.7,
     "total": 258
+   },
+   {
+    "data": "2026-12-03",
+    "nota": 4.7,
+    "total": 258
    }
   ]
  },
@@ -1287,6 +1327,11 @@
    },
    {
     "data": "2026-12-02",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-03",
     "nota": 5,
     "total": 6
    }
@@ -1612,6 +1657,11 @@
    },
    {
     "data": "2026-12-02",
+    "nota": 4.9,
+    "total": 53
+   },
+   {
+    "data": "2026-12-03",
     "nota": 4.9,
     "total": 53
    }
