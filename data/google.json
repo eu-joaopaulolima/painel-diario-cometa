@@ -157,7 +157,8 @@
     "nota": 4.7,
     "total": 109
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "hyundai-tangara": {
   "avaliacoes": [
@@ -497,7 +498,8 @@
     "nota": 4.6,
     "total": 326
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
@@ -657,7 +659,8 @@
     "nota": 4.5,
     "total": 596
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "hyundai-sinop": {
   "avaliacoes": [
@@ -897,7 +900,8 @@
     "nota": 4.6,
     "total": 673
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "hyundai-cacoal": {
   "avaliacoes": [],
@@ -1031,7 +1035,8 @@
     "nota": 4.4,
     "total": 34
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "vw-caceres": {
   "avaliacoes": [
@@ -1246,7 +1251,8 @@
     "nota": 4.7,
     "total": 258
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "clicar-veiculos": {
   "avaliacoes": [],
@@ -1380,7 +1386,8 @@
     "nota": 5,
     "total": 6
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  },
  "clicar-caceres": {
   "avaliacoes": [
@@ -1715,6 +1722,7 @@
     "nota": 4.9,
     "total": 53
    }
-  ]
+  ],
+  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
  }
 }
