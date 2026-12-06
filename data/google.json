@@ -156,9 +156,13 @@
     "data": "2026-12-04",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.7,
+    "total": 109
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "hyundai-tangara": {
   "avaliacoes": [
@@ -497,12 +501,26 @@
     "data": "2026-12-04",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.6,
+    "total": 326
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21adlZIVTBiRUZNY0d3MU5UbHNVVTQyWms4NVNsRRAB",
+    "ts": "2026-12-05T01:13:58.236Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25wcWVHeGtUM2Q2VTBWUGJESTBkWEpFYW1SemRuYxAB",
+    "ts": "2026-12-04T16:06:24.810Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNVVsZ3RaVWhKWjA1a1NFMURkRUUyWjJGUlNWRRAB",
     "ts": "2026-12-02T22:18:31.057Z",
@@ -658,12 +676,26 @@
     "data": "2026-12-04",
     "nota": 4.5,
     "total": 596
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.5,
+    "total": 598
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "hyundai-sinop": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWlZFVmtPVnBHTlcxQ1JYZzRSREIwVW5weWIzYxAB",
+    "ts": "2026-12-05T13:00:01.884Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1amMxTjZaWFpMZFU1cWJETmFOV1ZyZUhGbFRtYxAB",
+    "ts": "2026-12-04T18:53:18.438Z",
+    "estrelas": 1
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxdVRWSTRUR2cwTjBsSU5UQlpTekZIV1dNd1YxRRAB",
     "ts": "2026-12-03T19:14:30.564Z",
@@ -899,9 +931,13 @@
     "data": "2026-12-04",
     "nota": 4.6,
     "total": 673
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.6,
+    "total": 675
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "hyundai-cacoal": {
   "avaliacoes": [],
@@ -1034,9 +1070,13 @@
     "data": "2026-12-04",
     "nota": 4.4,
     "total": 34
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.4,
+    "total": 34
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "vw-caceres": {
   "avaliacoes": [
@@ -1250,9 +1290,13 @@
     "data": "2026-12-04",
     "nota": 4.7,
     "total": 258
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.7,
+    "total": 258
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "clicar-veiculos": {
   "avaliacoes": [],
@@ -1385,9 +1429,13 @@
     "data": "2026-12-04",
     "nota": 5,
     "total": 6
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 5,
+    "total": 6
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  },
  "clicar-caceres": {
   "avaliacoes": [
@@ -1721,8 +1769,12 @@
     "data": "2026-12-04",
     "nota": 4.9,
     "total": 53
+   },
+   {
+    "data": "2026-12-06",
+    "nota": 4.9,
+    "total": 53
    }
-  ],
-  "erro": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+  ]
  }
 }
