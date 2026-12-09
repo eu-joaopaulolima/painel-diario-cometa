@@ -171,6 +171,11 @@
     "data": "2026-12-08",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-09",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -526,6 +531,11 @@
     "data": "2026-12-08",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-09",
+    "nota": 4.6,
+    "total": 326
    }
   ]
  },
@@ -709,6 +719,11 @@
    },
    {
     "data": "2026-12-08",
+    "nota": 4.5,
+    "total": 598
+   },
+   {
+    "data": "2026-12-09",
     "nota": 4.5,
     "total": 598
    }
@@ -976,6 +991,11 @@
     "data": "2026-12-08",
     "nota": 4.6,
     "total": 675
+   },
+   {
+    "data": "2026-12-09",
+    "nota": 4.6,
+    "total": 675
    }
   ]
  },
@@ -1123,6 +1143,11 @@
    },
    {
     "data": "2026-12-08",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-09",
     "nota": 4.4,
     "total": 34
    }
@@ -1355,6 +1380,11 @@
     "data": "2026-12-08",
     "nota": 4.7,
     "total": 258
+   },
+   {
+    "data": "2026-12-09",
+    "nota": 4.7,
+    "total": 258
    }
   ]
  },
@@ -1504,11 +1534,131 @@
     "data": "2026-12-08",
     "nota": 5,
     "total": 6
+   },
+   {
+    "data": "2026-12-09",
+    "nota": 5,
+    "total": 6
    }
   ]
  },
  "clicar-caceres": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2poVExWOTZVRlJFTVc1WWR6RmxjMjlJYzFWNloxRRAB",
+    "ts": "2026-12-08T13:55:04.972Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21vNFpVeE5OazFWTkhsMWNFTkdUVEZpVFdGSVFtYxAB",
+    "ts": "2026-12-08T13:54:44.352Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xnd1psbFlkV0ZqTUVkamF6RkNNRk5vY21JNGJWRRAB",
+    "ts": "2026-12-08T13:53:30.296Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSR016RnBRV2RyTTBaVE5VUjVWbUZFYkd0SVMwRRAB",
+    "ts": "2026-12-08T13:53:22.263Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWlMyRndiRjl2VTFVeFdUUTRTRVpNUkY5R1psRRAB",
+    "ts": "2026-12-08T13:52:38.800Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGQ2FFSmxOVEpYVkd4VlJ5MW1aVFpCV0ZCSFpYYxAB",
+    "ts": "2026-12-08T13:51:30.230Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21KYWVEaFRRamw1ZG0xUmEyeExOVEprUzJkeVEzYxAB",
+    "ts": "2026-12-08T13:50:54.992Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaRVUxaERUa1JUTFhwcVNreGpPSGxFYTNReVRXYxAB",
+    "ts": "2026-12-08T13:47:37.849Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25GRk4xWTJRV1ppWWtWNWN6SkdVRk52UjBKcmJVRRAB",
+    "ts": "2026-12-08T13:47:18.751Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25KNlJ6QlFhbk42Y0dFMGFXcHBRVWRSZGxOQ05VRRAB",
+    "ts": "2026-12-08T13:46:40.362Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tjdE5YSnVTVVptVW1KUVJIWjFkRE0zUjJsSVEyYxAB",
+    "ts": "2026-12-08T13:46:24.965Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT205MVQwVTVYMkp2Vmxjd1EyTkhZM2xyZFU4NFJXYxAB",
+    "ts": "2026-12-08T13:45:51.923Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WVVpFODVUM010UjBGUE0wZFpXVEpHT0RkM1pXYxAB",
+    "ts": "2026-12-08T13:45:37.010Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT20wME5GWlhkVWc1ZWtscFNrRmhPVlJLWnpsbVNHYxAB",
+    "ts": "2026-12-08T13:45:12.694Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xObFdqTmZMWFV4Vkc1WFZUSXpOR28wU2w5UVpGRRAB",
+    "ts": "2026-12-08T13:44:08.514Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT20xMmJteGtNa1JoVEZoc1RXZEhha2hNWDBwcWJFRRAB",
+    "ts": "2026-12-08T13:44:05.764Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21kdlJHWk1ORXRGTmtSb0xXSllibGszVlhGdE9HYxAB",
+    "ts": "2026-12-08T13:44:04.504Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5cWEzSlpZaTFvVkROeFkwVmZNMEZEYTBNNWVsRRAB",
+    "ts": "2026-12-08T13:43:56.167Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2twQ1lXdzVOMHByUnpGa1dUUkhkVU0yVERWdlQyYxAB",
+    "ts": "2026-12-08T13:40:36.629Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25ScmQzbGpOVjgwUlVSd2NFaGZjWG8yUzJrMmFuYxAB",
+    "ts": "2026-12-08T13:16:20.552Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25BemJHOWlMVXBSVVRCTFNIZG5ZMWxoYmtSelEwRRAB",
+    "ts": "2026-12-08T13:13:19.566Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT205dVZYWm1ZekZOYzNGUVRXbHNPVkIxWVdvNVNFRRAB",
+    "ts": "2026-12-08T13:12:27.467Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT201VlZrSk9YMEZGUVVOeVRtRnVUamsxYlRsblZIYxAB",
+    "ts": "2026-12-08T13:09:49.656Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVFpYTmlSMnRoTjNoemVsRllUWGs1UjFCZmJuYxAB",
     "ts": "2026-11-28T16:53:42.613Z",
@@ -1854,6 +2004,11 @@
     "data": "2026-12-08",
     "nota": 4.9,
     "total": 53
+   },
+   {
+    "data": "2026-12-09",
+    "nota": 4.9,
+    "total": 75
    }
   ]
  }
