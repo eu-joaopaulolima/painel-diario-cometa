@@ -181,6 +181,11 @@
     "data": "2026-12-10",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-11",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -546,6 +551,11 @@
     "data": "2026-12-10",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-11",
+    "nota": 4.6,
+    "total": 326
    }
   ]
  },
@@ -741,11 +751,21 @@
     "data": "2026-12-10",
     "nota": 4.5,
     "total": 598
+   },
+   {
+    "data": "2026-12-11",
+    "nota": 4.5,
+    "total": 598
    }
   ]
  },
  "hyundai-sinop": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21JeVduRkZjM2MwVDFkMU56bHlaM2QwUW1JMGRVRRAB",
+    "ts": "2026-12-10T20:31:47.983Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWlZFVmtPVnBHTlcxQ1JYZzRSREIwVW5weWIzYxAB",
     "ts": "2026-12-05T13:00:01.884Z",
@@ -1016,6 +1036,11 @@
     "data": "2026-12-10",
     "nota": 4.6,
     "total": 675
+   },
+   {
+    "data": "2026-12-11",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
@@ -1173,6 +1198,11 @@
    },
    {
     "data": "2026-12-10",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-11",
     "nota": 4.4,
     "total": 34
    }
@@ -1415,6 +1445,11 @@
     "data": "2026-12-10",
     "nota": 4.7,
     "total": 258
+   },
+   {
+    "data": "2026-12-11",
+    "nota": 4.7,
+    "total": 258
    }
   ]
  },
@@ -1572,6 +1607,11 @@
    },
    {
     "data": "2026-12-10",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-11",
     "nota": 5,
     "total": 6
    }
@@ -2047,6 +2087,11 @@
    },
    {
     "data": "2026-12-10",
+    "nota": 4.9,
+    "total": 75
+   },
+   {
+    "data": "2026-12-11",
     "nota": 4.9,
     "total": 75
    }
