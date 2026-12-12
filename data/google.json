@@ -186,6 +186,11 @@
     "data": "2026-12-11",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-12",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -556,11 +561,21 @@
     "data": "2026-12-11",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-12",
+    "nota": 4.6,
+    "total": 326
    }
   ]
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21Ock5XUnplVWRHZFVweGRGRkNOazFHYlhWTFEzYxAB",
+    "ts": "2026-12-11T11:39:45.659Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT21adlZIVTBiRUZNY0d3MU5UbHNVVTQyWms4NVNsRRAB",
     "ts": "2026-12-05T01:13:58.236Z",
@@ -756,6 +771,11 @@
     "data": "2026-12-11",
     "nota": 4.5,
     "total": 598
+   },
+   {
+    "data": "2026-12-12",
+    "nota": 4.5,
+    "total": 599
    }
   ]
  },
@@ -1041,6 +1061,11 @@
     "data": "2026-12-11",
     "nota": 4.6,
     "total": 676
+   },
+   {
+    "data": "2026-12-12",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
@@ -1203,6 +1228,11 @@
    },
    {
     "data": "2026-12-11",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-12",
     "nota": 4.4,
     "total": 34
    }
@@ -1450,6 +1480,11 @@
     "data": "2026-12-11",
     "nota": 4.7,
     "total": 258
+   },
+   {
+    "data": "2026-12-12",
+    "nota": 4.7,
+    "total": 258
    }
   ]
  },
@@ -1612,6 +1647,11 @@
    },
    {
     "data": "2026-12-11",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-12",
     "nota": 5,
     "total": 6
    }
@@ -2092,6 +2132,11 @@
    },
    {
     "data": "2026-12-11",
+    "nota": 4.9,
+    "total": 75
+   },
+   {
+    "data": "2026-12-12",
     "nota": 4.9,
     "total": 75
    }
