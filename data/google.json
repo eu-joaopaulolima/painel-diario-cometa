@@ -206,6 +206,11 @@
     "data": "2026-12-15",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-16",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -596,6 +601,11 @@
     "data": "2026-12-15",
     "nota": 4.6,
     "total": 326
+   },
+   {
+    "data": "2026-12-16",
+    "nota": 4.6,
+    "total": 326
    }
   ]
  },
@@ -821,6 +831,11 @@
     "data": "2026-12-15",
     "nota": 4.5,
     "total": 599
+   },
+   {
+    "data": "2026-12-16",
+    "nota": 4.5,
+    "total": 598
    }
   ]
  },
@@ -1126,15 +1141,20 @@
     "data": "2026-12-15",
     "nota": 4.6,
     "total": 676
+   },
+   {
+    "data": "2026-12-16",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
  "hyundai-cacoal": {
   "avaliacoes": [],
   "place_id": "ChIJs16Y-WcvyJMRXTRVFWmguDc",
-  "nome_google": "Cometa Hyundai - Cacoal - RO",
-  "endereco": "Av. Castelo Branco, 18666 - sl 01 Térreo - Princesa Isabel, Cacoal - RO, 76964-012, Brasil",
-  "link_maps": "https://www.google.com/maps/search/?api=1&query=Cometa%20Hyundai%20-%20Cacoal%20-%20RO&query_place_id=ChIJs16Y-WcvyJMRXTRVFWmguDc",
+  "nome_google": "Hyundai Cometa Cacoal",
+  "endereco": "Av. Castelo Branco, 15809 - Santo Antônio, Cacoal - RO, 76967-211, Brasil",
+  "link_maps": "https://www.google.com/maps/search/?api=1&query=Hyundai%20Cometa%20Cacoal&query_place_id=ChIJs16Y-WcvyJMRXTRVFWmguDc",
   "historico": [
    {
     "data": "2026-11-10",
@@ -1308,6 +1328,11 @@
    },
    {
     "data": "2026-12-15",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-16",
     "nota": 4.4,
     "total": 34
    }
@@ -1580,6 +1605,11 @@
     "data": "2026-12-15",
     "nota": 4.7,
     "total": 259
+   },
+   {
+    "data": "2026-12-16",
+    "nota": 4.7,
+    "total": 259
    }
   ]
  },
@@ -1762,6 +1792,11 @@
    },
    {
     "data": "2026-12-15",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-16",
     "nota": 5,
     "total": 6
    }
@@ -2262,6 +2297,11 @@
    },
    {
     "data": "2026-12-15",
+    "nota": 4.9,
+    "total": 75
+   },
+   {
+    "data": "2026-12-16",
     "nota": 4.9,
     "total": 75
    }
