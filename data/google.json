@@ -221,11 +221,76 @@
     "data": "2026-12-18",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-19",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
  "hyundai-tangara": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25KdmEyUTBOVVl3WkU5b2QyWkpNbXR0ZUdOd1IzYxAB",
+    "ts": "2026-12-18T17:37:57.973Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tRdFYwMVJkRGM1WDFCc2FVb3lZbFpVVVdoaFpVRRAB",
+    "ts": "2026-12-18T17:27:52.550Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2poU1luVkNlbUYwY1ZBMldsSXRRbDh4Ym5KVWFGRRAB",
+    "ts": "2026-12-18T16:25:10.865Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0ck9UQXdYMGd5WTA1WGJFRlRRWGRHWjNabFVFRRAB",
+    "ts": "2026-12-18T16:07:18.252Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOTk5VOHphRFprTkVvM1pVZHRRblJpWjA4ek1tYxAB",
+    "ts": "2026-12-18T15:51:49.297Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCak9VOUtTSFJaZFdGaVoxSk1UMmRzUWtwYVVIYxAB",
+    "ts": "2026-12-18T15:38:52.457Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21wTFV6ZFZkMEpHUVUxc2RIcHNPRkJ1T0ZndFIxRRAB",
+    "ts": "2026-12-18T15:19:42.062Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWMGNIUnJSVlkxU2xkR1RXYzVSbXBDTmxKQ1dWRRAB",
+    "ts": "2026-12-18T14:29:32.765Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25GbmFtdHJjbTlZWjNoSGNFZ3pkbk5FU0RKblRWRRAB",
+    "ts": "2026-12-18T13:59:02.772Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcU0yNWFOemhwY1UxMGNrcHFUbWc0WlU5WVNGRRAB",
+    "ts": "2026-12-18T13:31:57.926Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2psMFNXSm9YM1YxTFdwamVFTTFTamREUzJkbGJsRRAB",
+    "ts": "2026-12-18T13:31:46.659Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT214ZmVsOXhkMGxPYkZaYVpEbHBaRFI1VUMxUU9IYxAB",
+    "ts": "2026-12-18T13:31:03.586Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25CMGREUlVjV1UxUjBGQ2FESkpjVWx2ZFVaVlNFRRAB",
     "ts": "2026-12-17T19:47:21.732Z",
@@ -646,6 +711,11 @@
     "data": "2026-12-18",
     "nota": 4.6,
     "total": 330
+   },
+   {
+    "data": "2026-12-19",
+    "nota": 4.7,
+    "total": 342
    }
   ]
  },
@@ -884,6 +954,11 @@
    },
    {
     "data": "2026-12-18",
+    "nota": 4.5,
+    "total": 598
+   },
+   {
+    "data": "2026-12-19",
     "nota": 4.5,
     "total": 598
    }
@@ -1206,6 +1281,11 @@
     "data": "2026-12-18",
     "nota": 4.6,
     "total": 676
+   },
+   {
+    "data": "2026-12-19",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
@@ -1403,6 +1483,11 @@
    },
    {
     "data": "2026-12-18",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-19",
     "nota": 4.4,
     "total": 34
    }
@@ -1690,6 +1775,11 @@
     "data": "2026-12-18",
     "nota": 4.7,
     "total": 259
+   },
+   {
+    "data": "2026-12-19",
+    "nota": 4.7,
+    "total": 259
    }
   ]
  },
@@ -1887,6 +1977,11 @@
    },
    {
     "data": "2026-12-18",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-19",
     "nota": 5,
     "total": 6
    }
@@ -2402,6 +2497,11 @@
    },
    {
     "data": "2026-12-18",
+    "nota": 4.9,
+    "total": 75
+   },
+   {
+    "data": "2026-12-19",
     "nota": 4.9,
     "total": 75
    }
