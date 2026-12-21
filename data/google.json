@@ -231,6 +231,11 @@
     "data": "2026-12-20",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-21",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -249,6 +254,11 @@
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT20xbWNIRlBVM0pPYmpkQ1dVWllSMjEzYTNoQ2RHYxAB",
     "ts": "2026-12-18T19:09:49.531Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25GVFVrOUtlRkpmU1ZrNFpFbHdOakppYlV4T1MxRRAB",
+    "ts": "2026-12-18T17:40:31.305Z",
     "estrelas": 5
    },
    {
@@ -741,6 +751,11 @@
     "data": "2026-12-20",
     "nota": 4.7,
     "total": 345
+   },
+   {
+    "data": "2026-12-21",
+    "nota": 4.7,
+    "total": 346
    }
   ]
  },
@@ -989,6 +1004,11 @@
    },
    {
     "data": "2026-12-20",
+    "nota": 4.5,
+    "total": 598
+   },
+   {
+    "data": "2026-12-21",
     "nota": 4.5,
     "total": 598
    }
@@ -1321,6 +1341,11 @@
     "data": "2026-12-20",
     "nota": 4.6,
     "total": 676
+   },
+   {
+    "data": "2026-12-21",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
@@ -1528,6 +1553,11 @@
    },
    {
     "data": "2026-12-20",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-21",
     "nota": 4.4,
     "total": 34
    }
@@ -1825,6 +1855,11 @@
     "data": "2026-12-20",
     "nota": 4.7,
     "total": 259
+   },
+   {
+    "data": "2026-12-21",
+    "nota": 4.7,
+    "total": 259
    }
   ]
  },
@@ -2032,6 +2067,11 @@
    },
    {
     "data": "2026-12-20",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-21",
     "nota": 5,
     "total": 6
    }
@@ -2557,6 +2597,11 @@
    },
    {
     "data": "2026-12-20",
+    "nota": 4.9,
+    "total": 75
+   },
+   {
+    "data": "2026-12-21",
     "nota": 4.9,
     "total": 75
    }
