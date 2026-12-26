@@ -256,6 +256,11 @@
     "data": "2026-12-25",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-26",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -866,11 +871,21 @@
     "data": "2026-12-25",
     "nota": 4.7,
     "total": 359
+   },
+   {
+    "data": "2026-12-26",
+    "nota": 4.7,
+    "total": 359
    }
   ]
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNVVsZ3RaVWhKWjA1a1NFMURkRUUyWjJGUlNWRRAB",
+    "ts": "2026-12-25T14:26:21.226Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT21Ock5XUnplVWRHZFVweGRGRkNOazFHYlhWTFEzYxAB",
     "ts": "2026-12-11T11:39:45.659Z",
@@ -884,11 +899,6 @@
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25wcWVHeGtUM2Q2VTBWUGJESTBkWEpFYW1SemRuYxAB",
     "ts": "2026-12-04T16:06:24.810Z",
-    "estrelas": 5
-   },
-   {
-    "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNVVsZ3RaVWhKWjA1a1NFMURkRUUyWjJGUlNWRRAB",
-    "ts": "2026-12-02T22:18:31.057Z",
     "estrelas": 5
    },
    {
@@ -1139,6 +1149,11 @@
    },
    {
     "data": "2026-12-25",
+    "nota": 4.5,
+    "total": 598
+   },
+   {
+    "data": "2026-12-26",
     "nota": 4.5,
     "total": 598
    }
@@ -1496,6 +1511,11 @@
     "data": "2026-12-25",
     "nota": 4.6,
     "total": 676
+   },
+   {
+    "data": "2026-12-26",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
@@ -1728,6 +1748,11 @@
    },
    {
     "data": "2026-12-25",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-26",
     "nota": 4.4,
     "total": 34
    }
@@ -2050,6 +2075,11 @@
     "data": "2026-12-25",
     "nota": 4.7,
     "total": 259
+   },
+   {
+    "data": "2026-12-26",
+    "nota": 4.7,
+    "total": 259
    }
   ]
  },
@@ -2282,6 +2312,11 @@
    },
    {
     "data": "2026-12-25",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-26",
     "nota": 5,
     "total": 6
    }
@@ -2837,6 +2872,11 @@
    },
    {
     "data": "2026-12-25",
+    "nota": 4.9,
+    "total": 76
+   },
+   {
+    "data": "2026-12-26",
     "nota": 4.9,
     "total": 76
    }
