@@ -271,11 +271,31 @@
     "data": "2026-12-28",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-29",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
  "hyundai-tangara": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21aMllURmhOREJqVGtObGVtaDJabmxpZDAxdWNGRRAB",
+    "ts": "2026-12-28T20:09:10.139Z",
+    "estrelas": 4
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKSk1FVk9hMlpuWTFabVJXOUtiR0pCVjNFNVZuYxAB",
+    "ts": "2026-12-28T20:07:36.169Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25WSmJ5MXZibEpoZERKVlNrbFpkVEZLY2xBNVEzYxAB",
+    "ts": "2026-12-28T20:06:38.097Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVVJFOVBibEI1ZFdaUGNXSjVha2hTUVdSbmFVRRAB",
     "ts": "2026-12-24T21:04:54.927Z",
@@ -896,6 +916,11 @@
     "data": "2026-12-28",
     "nota": 4.7,
     "total": 359
+   },
+   {
+    "data": "2026-12-29",
+    "nota": 4.7,
+    "total": 362
    }
   ]
  },
@@ -1184,6 +1209,11 @@
    },
    {
     "data": "2026-12-28",
+    "nota": 4.5,
+    "total": 598
+   },
+   {
+    "data": "2026-12-29",
     "nota": 4.5,
     "total": 598
    }
@@ -1556,6 +1586,11 @@
     "data": "2026-12-28",
     "nota": 4.6,
     "total": 676
+   },
+   {
+    "data": "2026-12-29",
+    "nota": 4.6,
+    "total": 676
    }
   ]
  },
@@ -1805,6 +1840,11 @@
     "data": "2026-12-28",
     "nota": 4.4,
     "total": 34
+   },
+   {
+    "data": "2026-12-29",
+    "nota": 4.4,
+    "total": 34
    }
   ]
  },
@@ -1898,7 +1938,7 @@
   ],
   "place_id": "ChIJaabc_6j_mpMRKuIGzl2_GXU",
   "nome_google": "Cometa Volkswagen - Concessionária",
-  "endereco": "Av. São Luís, 1990 B - Junco, Cáceres - MT, 78200-880, Brasil",
+  "endereco": "Av. São Luís, 1991 - Junco, Cáceres - MT, 78200-880, Brasil",
   "link_maps": "https://www.google.com/maps/search/?api=1&query=Cometa%20Volkswagen%20-%20Concession%C3%A1ria&query_place_id=ChIJaabc_6j_mpMRKuIGzl2_GXU",
   "historico": [
    {
@@ -2138,6 +2178,11 @@
    },
    {
     "data": "2026-12-28",
+    "nota": 4.7,
+    "total": 259
+   },
+   {
+    "data": "2026-12-29",
     "nota": 4.7,
     "total": 259
    }
@@ -2387,6 +2432,11 @@
    },
    {
     "data": "2026-12-28",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-29",
     "nota": 5,
     "total": 6
    }
@@ -2957,6 +3007,11 @@
    },
    {
     "data": "2026-12-28",
+    "nota": 4.9,
+    "total": 76
+   },
+   {
+    "data": "2026-12-29",
     "nota": 4.9,
     "total": 76
    }
