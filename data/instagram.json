@@ -1,9 +1,9 @@
 {
  "hyundai.cometa.vilhena": {
   "nome": "Hyundai Cometa Vilhena",
-  "foto": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/629258894_18313941058250179_6332508755056759446_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=VyEGCWr8FOMQ7kNvwExbOLk&_nc_oc=Adp5RlF87T9hyBVTKQBMqHJof9qvK22vnwh_bhwZ7YT8-p7az_jiWG6KIQSghnKsstQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=LZmXkHnHGOSL44mOxk0Jmw&oh=00_AQblFpaFh8aoJnG1q8yoG777ZUSQRG8fS_H4WRs62I5QcQ&oe=6B3A9DD0",
-  "seguidores": 3932,
-  "total_posts": 226,
+  "foto": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/629258894_18313941058250179_6332508755056759446_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=VyEGCWr8FOMQ7kNvwGZ0SLu&_nc_oc=Ado7pNsNgB4t0MVUH0NAD9jAIRdWA53YVWpkP50HFf9AAEzdaGDNybJblb8sxiICaic&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=ws0ksuaglqNnKKnc9z6kKA&oh=00_AQZd8mZM9rGYkGOcCzHouP7E6gpeN06bUq3_d3oNfh2hlw&oe=6B3BEF50",
+  "seguidores": 3933,
+  "total_posts": 227,
   "seguidores_hist": [
    {
     "data": "2026-11-10",
@@ -208,9 +208,19 @@
    {
     "data": "2026-12-30",
     "seguidores": 3932
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 3933
    }
   ],
   "posts": [
+   {
+    "id": "18013780385786058",
+    "ts": "2026-12-30T14:23:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dhk2oEhhKn3/"
+   },
    {
     "id": "18002243270843888",
     "ts": "2026-12-25T12:00:49+0000",
@@ -674,12 +684,12 @@
     "link": "https://www.instagram.com/p/Da0KJMkh2S6/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  },
  "hyundai.cometa.tangara": {
   "nome": "Hyundai Cometa Tangará",
-  "foto": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.2885-15/471590583_1763004167798132_7192769178905937752_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=RmDV4MjpB48Q7kNvwGqImVy&_nc_oc=AdqesGhuC7ZZUzIa8ATMTRsiDoKp-IRtTwpa0562tPkev_Lxfe3aPuL-yCuhV0Kk_3c&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQZ6xtBmmCYe6tWGeQYn2Rlgc4k74kWeIPW-u3muW_WDjg&oe=6B3AC87A",
-  "seguidores": 5778,
+  "foto": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.2885-15/471590583_1763004167798132_7192769178905937752_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=RmDV4MjpB48Q7kNvwFz7GzR&_nc_oc=AdpQy3cMiF7PnO_S4IgVqJK50BPztfsGR18ADGlMbYiBXPw0Vb1oRSt3FTOM_6MqDwU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQb13f4dYYuOljIhao6sv6_5ogV4xvl2KaCNFQ60v2Yqlw&oe=6B3C19FA",
+  "seguidores": 5789,
   "total_posts": 1594,
   "seguidores_hist": [
    {
@@ -885,6 +895,10 @@
    {
     "data": "2026-12-30",
     "seguidores": 5778
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 5789
    }
   ],
   "posts": [
@@ -1345,13 +1359,13 @@
     "link": "https://www.instagram.com/reel/DZm1jIGgJFU/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  },
  "hyundai.cometa.rondonopolis": {
   "nome": "Hyundai Cometa Rondonópolis",
-  "foto": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.2885-15/471779660_564858532976105_932848148413713074_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=mjP4rc7CBMgQ7kNvwFi2_H5&_nc_oc=AdqYqNmy5C-X3YcvBhvuoUvQc4aZJ55Ed6uPQ-hFLtxWdVFitD08GOutlgJ2Yj2EBqc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQY9zyedbcnhDtT-GSKdbUuSdx0ZZL3IMCV8QldTLQOQTw&oe=6B3ACF81",
-  "seguidores": 11007,
-  "total_posts": 1924,
+  "foto": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.2885-15/471779660_564858532976105_932848148413713074_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=mjP4rc7CBMgQ7kNvwHZPgJf&_nc_oc=Adq5Gw6YkZQ6VC271re4DzWbPAhWBSOiZpQqTzX-L4yjfz9le0hOsP-70xZXnl7sD7o&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQaio1m9PLWp7xeV4ndVwyWzRunnQTNM-2lgI5C2-HJ3jg&oe=6B3C2101",
+  "seguidores": 11008,
+  "total_posts": 1912,
   "seguidores_hist": [
    {
     "data": "2026-11-10",
@@ -1556,9 +1570,19 @@
    {
     "data": "2026-12-30",
     "seguidores": 11007
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 11008
    }
   ],
   "posts": [
+   {
+    "id": "18136941274698886",
+    "ts": "2026-12-30T20:08:14+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhleZj6Hxbe/"
+   },
    {
     "id": "18135088822859553",
     "ts": "2026-12-29T21:32:47+0000",
@@ -2112,12 +2136,12 @@
     "link": "https://www.instagram.com/p/DczT2JelbeI/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  },
  "hyundai.cometa.sinop": {
   "nome": "Hyundai Cometa Sinop",
-  "foto": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.2885-15/471849547_2011397799271967_4467495333942863051_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=oTlQ7OlgHP0Q7kNvwFc4XWs&_nc_oc=AdoMLDDw59LD--FJ8gKrVIB2fTcLLKHnGrfLu6-r1d_SLPPQfqbjgF5L0od63PjbCz0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&oh=00_AQY0QmgPFaa482I3h5kOmGC9LwTOdvAEVtXBJdMwuudJQg&oe=6B3ABA64",
-  "seguidores": 8357,
+  "foto": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.2885-15/471849547_2011397799271967_4467495333942863051_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=oTlQ7OlgHP0Q7kNvwEgAnLd&_nc_oc=Adon_53_D_WhzFFixKPF4BYzzYyeDUcKrNoN3ShY0DJ62jsFxxxQYHSazXpJfm711W4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQatvKbNU-YvyvVykA7T2yfw8-Or_JqMeXXp76HNbzgTfQ&oe=6B3C0BE4",
+  "seguidores": 8356,
   "total_posts": 1484,
   "seguidores_hist": [
    {
@@ -2323,6 +2347,10 @@
    {
     "data": "2026-12-30",
     "seguidores": 8357
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 8356
    }
   ],
   "posts": [
@@ -2867,12 +2895,12 @@
     "link": "https://www.instagram.com/p/DYel5AUII1i/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  },
  "hyundai.cometa.cacoal": {
   "nome": "Hyundai Cometa Cacoal",
-  "foto": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/673847283_18087432062080975_3067453602555516010_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=iMz2CNNBOv0Q7kNvwEtORr3&_nc_oc=Adrz0WeuxMCHQSVbvLXI8REJTzrmE2gMVhU8WVDlWd32I8BpzxERLr-PmAR49dYMM6g&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=zYRfyfXrxvhUfs4CHP6oWg&oh=00_AQaik712XICAndBRxy2TsA6AfAQ_vH4n2KJ69qxddEkxrg&oe=6B3ABA1B",
-  "seguidores": 730,
+  "foto": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/673847283_18087432062080975_3067453602555516010_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=FiGkKyK8ZHQQ7kNvwECqYzM&_nc_oc=AdqKtWlL44Esr888FWiPyzXj0dT7aar-LGz9FnoJZ-mbE1u96422SqoVhCKDMIgVE_w&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=vVx3MFsNLLjELxmweMPAgQ&oh=00_AQZ9KC1PO_rs6zA-p99_WB8llnZMggIAXXnKpk12XLO18Q&oe=6B3C0B9B",
+  "seguidores": 735,
   "total_posts": 71,
   "seguidores_hist": [
    {
@@ -3078,6 +3106,10 @@
    {
     "data": "2026-12-30",
     "seguidores": 730
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 735
    }
   ],
   "posts": [
@@ -3436,12 +3468,12 @@
     "link": "https://www.instagram.com/reel/DZm1pB_jIRw/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  },
  "cometavw.caceres": {
   "nome": "Concessionária Cometa Volkswagen",
-  "foto": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/613084934_18150873835432585_1654549683752463310_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Y4_1tONeD10Q7kNvwEjYjyc&_nc_oc=AdqNB7yx-DwNbQ4HERvVW42VO1BhAJ_G-IeQ-pxBZ_PdFceXhrgXqMztHW3DC9fP910&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=0cptTJkevwx_D24I2FAktQ&oh=00_AQZJkRDDKOLoGUAB5rnQBCkg17l4tRDAboaxP3q63uAFLg&oe=6B3ACA22",
-  "seguidores": 6704,
+  "foto": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/613084934_18150873835432585_1654549683752463310_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Y4_1tONeD10Q7kNvwHsT6-Y&_nc_oc=AdqhGZN3LBINGcvZjThILhKr80EWznO6XfcCv2Ic5Xuhm3PNuXCFWoUPvEmj4adfc0g&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=44-ttwF0oV1Sm5v1WIpjYQ&oh=00_AQZ4Ouvaq4ZiVenEWN66faVoTsq5PQXX4brg3C-D_mwZ5g&oe=6B3C1BA2",
+  "seguidores": 6708,
   "total_posts": 2618,
   "seguidores_hist": [
    {
@@ -3647,6 +3679,10 @@
    {
     "data": "2026-12-30",
     "seguidores": 6704
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 6708
    }
   ],
   "posts": [
@@ -4071,12 +4107,12 @@
     "link": "https://www.instagram.com/p/DX9c_eOtHJl/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  },
  "clicar.veiculos": {
   "nome": "CliCAR Veículos",
-  "foto": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/539797262_17912408235190917_3108839944954499607_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Ib67RCezaVwQ7kNvwEKePxR&_nc_oc=AdpjS-l5M6S4MQUGxT8JnkWBntTtruhaaaP7usHFc81mWuHlkSSulY1jcFBakYcHv5s&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=rqidlsxlTz1TeZf2TZkSpg&oh=00_AQZ7qrQywJIwQQj9Uyu2g33BOswLgTr2PKslw0psiKcdfA&oe=6B3AD14F",
-  "seguidores": 2332,
+  "foto": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/539797262_17912408235190917_3108839944954499607_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Ib67RCezaVwQ7kNvwG3sph5&_nc_oc=AdqHXe_s0BS2QJR_fa5D2zod4D1eFk1zM9qVY6dvrqZQqP7MMyLUCQJTHS9NOpLCJ3Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=escFlIqlsSDSgWdw67IvNw&oh=00_AQZkZTBrKfeFk_n9Jt9RxcTFUW_DFRaNaApfsFZF0cyL_Q&oe=6B3C22CF",
+  "seguidores": 2333,
   "total_posts": 577,
   "seguidores_hist": [
    {
@@ -4282,6 +4318,10 @@
    {
     "data": "2026-12-30",
     "seguidores": 2332
+   },
+   {
+    "data": "2026-12-31",
+    "seguidores": 2333
    }
   ],
   "posts": [
@@ -4928,6 +4968,6 @@
     "link": "https://www.instagram.com/p/Dcb5heDm_iA/"
    }
   ],
-  "coletado_em": "2026-12-30T11:00:30.796931+00:00"
+  "coletado_em": "2026-12-31T11:00:23.344153+00:00"
  }
 }

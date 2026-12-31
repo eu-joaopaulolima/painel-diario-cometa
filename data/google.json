@@ -281,11 +281,26 @@
     "data": "2026-12-30",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2026-12-31",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
  "hyundai-tangara": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdFEwSllXSGxmZEhKclFXeENNMUZRVW1OcWIzYxAB",
+    "ts": "2026-12-30T20:21:09.126Z",
+    "estrelas": 5
+   },
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWldrRTBlSFJqY2pSMFQxaHlNaTB5VmxFMVRsRRAB",
+    "ts": "2026-12-30T20:20:09.918Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT21aMllURmhOREJqVGtObGVtaDJabmxpZDAxdWNGRRAB",
     "ts": "2026-12-28T20:09:10.139Z",
@@ -931,11 +946,21 @@
     "data": "2026-12-30",
     "nota": 4.7,
     "total": 362
+   },
+   {
+    "data": "2026-12-31",
+    "nota": 4.7,
+    "total": 364
    }
   ]
  },
  "hyundai-rondonopolis": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT25wMU9WTkxXbk5KVWtZNVdrTnBUbE5wVFY5WmJWRRAB",
+    "ts": "2026-12-30T15:43:40.157Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNVVsZ3RaVWhKWjA1a1NFMURkRUUyWjJGUlNWRRAB",
     "ts": "2026-12-25T14:26:21.226Z",
@@ -1231,6 +1256,11 @@
     "data": "2026-12-30",
     "nota": 4.5,
     "total": 598
+   },
+   {
+    "data": "2026-12-31",
+    "nota": 4.5,
+    "total": 599
    }
   ]
  },
@@ -1616,6 +1646,11 @@
     "data": "2026-12-30",
     "nota": 4.6,
     "total": 677
+   },
+   {
+    "data": "2026-12-31",
+    "nota": 4.6,
+    "total": 677
    }
   ]
  },
@@ -1873,6 +1908,11 @@
    },
    {
     "data": "2026-12-30",
+    "nota": 4.4,
+    "total": 34
+   },
+   {
+    "data": "2026-12-31",
     "nota": 4.4,
     "total": 34
    }
@@ -2220,6 +2260,11 @@
     "data": "2026-12-30",
     "nota": 4.7,
     "total": 259
+   },
+   {
+    "data": "2026-12-31",
+    "nota": 4.7,
+    "total": 259
    }
   ]
  },
@@ -2477,6 +2522,11 @@
    },
    {
     "data": "2026-12-30",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2026-12-31",
     "nota": 5,
     "total": 6
    }
@@ -3057,6 +3107,11 @@
    },
    {
     "data": "2026-12-30",
+    "nota": 4.9,
+    "total": 76
+   },
+   {
+    "data": "2026-12-31",
     "nota": 4.9,
     "total": 76
    }
