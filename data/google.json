@@ -286,6 +286,11 @@
     "data": "2026-12-31",
     "nota": 4.7,
     "total": 109
+   },
+   {
+    "data": "2027-01-01",
+    "nota": 4.7,
+    "total": 109
    }
   ]
  },
@@ -951,6 +956,11 @@
     "data": "2026-12-31",
     "nota": 4.7,
     "total": 364
+   },
+   {
+    "data": "2027-01-01",
+    "nota": 4.7,
+    "total": 364
    }
   ]
  },
@@ -1259,6 +1269,11 @@
    },
    {
     "data": "2026-12-31",
+    "nota": 4.5,
+    "total": 599
+   },
+   {
+    "data": "2027-01-01",
     "nota": 4.5,
     "total": 599
    }
@@ -1651,11 +1666,22 @@
     "data": "2026-12-31",
     "nota": 4.6,
     "total": 677
+   },
+   {
+    "data": "2027-01-01",
+    "nota": 4.6,
+    "total": 677
    }
   ]
  },
  "hyundai-cacoal": {
-  "avaliacoes": [],
+  "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFMVdIUmliM05UYW5SMWFqUm9iV3RYWkU5eGJGRRAB",
+    "ts": "2026-12-31T14:43:10.888Z",
+    "estrelas": 5
+   }
+  ],
   "place_id": "ChIJs16Y-WcvyJMRXTRVFWmguDc",
   "nome_google": "Hyundai Cometa Cacoal",
   "endereco": "Av. Castelo Branco, 15809 - Santo Antônio, Cacoal - RO, 76967-211, Brasil",
@@ -1915,6 +1941,11 @@
     "data": "2026-12-31",
     "nota": 4.4,
     "total": 34
+   },
+   {
+    "data": "2027-01-01",
+    "nota": 4.4,
+    "total": 35
    }
   ]
  },
@@ -2265,6 +2296,11 @@
     "data": "2026-12-31",
     "nota": 4.7,
     "total": 259
+   },
+   {
+    "data": "2027-01-01",
+    "nota": 4.7,
+    "total": 259
    }
   ]
  },
@@ -2527,6 +2563,11 @@
    },
    {
     "data": "2026-12-31",
+    "nota": 5,
+    "total": 6
+   },
+   {
+    "data": "2027-01-01",
     "nota": 5,
     "total": 6
    }
@@ -3112,6 +3153,11 @@
    },
    {
     "data": "2026-12-31",
+    "nota": 4.9,
+    "total": 76
+   },
+   {
+    "data": "2027-01-01",
     "nota": 4.9,
     "total": 76
    }
